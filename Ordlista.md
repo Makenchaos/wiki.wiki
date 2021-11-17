@@ -1,5 +1,5 @@
 * Git
-* Github
+** Github
 * WSL
 * Linux
 * Docker
