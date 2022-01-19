@@ -1,0 +1,1 @@
+Json är ett programspråk till för att omvandla javascript kod och avläsas av java kod.
