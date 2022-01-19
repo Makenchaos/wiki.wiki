@@ -1,0 +1,1 @@
+API "Application program interface", är för application development vilket innebär att det används för att skriva olika typer av applicationer för att sedan läsas av utav programmet. alltså typ för att läsa av funktioner och liknande.
