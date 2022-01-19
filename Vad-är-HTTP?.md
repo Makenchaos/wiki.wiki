@@ -1,0 +1,1 @@
+Hypertext Transfer Protocol, används för att läsa av filer etc som skickas via webbläsare, exempelvis om du skall in på google, så skickas en förfrågan till en server för att requesta filen från deras server som gör att du får upp hemsidan i webbläsaren av ditt eget val.
